@@ -1,7 +1,7 @@
 # Group Members & Work Breakdown
-Team Lead: Herman He
-Backend: Derek Lee
-Frontend: Naran Ivanchukov and Dominic Swaby
+- Team Lead: Herman He
+- Backend: Derek Lee
+- Frontend: Naran Ivanchukov and Dominic Swaby
 
 ## Day 1
  - Set up skeleton back end and connect to Atlas database - Herman/Derek
