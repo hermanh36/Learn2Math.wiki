@@ -6,3 +6,7 @@ Learn2Math is a lesson-based supplemental education application that allows visi
 
 Learn2Math is meant to help students organize their study materials and allow them to browse the same topic from different instructors. This way they are exposed to all fronts of a specific subject and help them better prepare for upcoming exams. By having the opinions and shown different methods of solving a problem from various professionals, students can choose the method that best fits them, rather than trying to memorize a difficult method that doesn't make sense to them conceptually.
 
+
+# B ?
+Many people remember, if only slightly, the joys and hardships of attending school growing up. However, not every person has had the fortune of having supplemental material to reference during their journey through school. Learn2Math, if only partly, hopes to alleviate this problem by providing free mathematics resources to bolster struggling students knowledge! Every student should be able to have additional resources available during their journey through school! 
+
