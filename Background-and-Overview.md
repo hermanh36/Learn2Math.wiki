@@ -1,1 +1,3 @@
-placeholder
+# Background and Overview
+
+Learn2Math is a lesson-based supplemental education application that allows visitors to sign up and gain access to a variety of math lessons. Math lessons have a multitude of categories, additionally ranging from grade-levels as well as a ramping difficulty as a user progresses. Visitors can sign up as either students or teachers, whereupon account-creation users will gain full access to lessons as well as optional practice tests to facilitate understanding of lessons after it's completion. Student users will also have the ability to create flash cards, to further assist subject retention, so that they can form notes in a design users will be most comfortable with. Teacher accounts, on the other hand, have the ability to create new lessons. Teachers can choose which general category and grade-level they would like to create a new lesson under.
