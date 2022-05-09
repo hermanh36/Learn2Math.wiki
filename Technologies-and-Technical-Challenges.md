@@ -9,11 +9,12 @@ LearnTwoMath is a online-platform in which users can share resources about mathe
 - Understanding how we want to structure our data and making sure all our lessons are structured identically
 - Coming up with seed data
 
-## Frontend: React-Redux, Node.js
+## Frontend: React-Redux, Node.js, Quill.js
 - The lessons will all have its parts shown when clicking on a specific lesson
 - Forms to create lessons, tests, flashcards, and users
 - Index and show pages for lessons, tests, and flashcards
 - Ability to delete if the current user is the owner of the lesson/test/flashcards
+- Quill will be used as the text editor to create new lessons
 
 ## Technical Challenges
 - UI design with a many of modals
